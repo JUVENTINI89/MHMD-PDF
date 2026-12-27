@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MHMD</title>
+<link rel="icon" href="/icon.png">
+<link rel="stylesheet" href="/ui2/style.css?v=__VERSION__">
+<script>window.TOKEN = "__TOKEN__"; window.VERSION = "__VERSION__";</script>
+</head>
+<body data-theme="paper">
+
+<!-- ============================================================ الأيقونات -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-open" viewBox="0 0 24 24"><path d="M3.5 7.5a2 2 0 0 1 2-2h4l2 2h7a2 2 0 0 1 2 2v1"/><path d="M3.5 7.5v10a2 2 0 0 0 2 2h12.3a2 2 0 0 0 1.9-1.4l1.8-5.6a1.2 1.2 0 0 0-1.1-1.5H8.1a2 2 0 0 0-1.9 1.4L3.5 18"/></symbol>
+    <symbol id="i-save" viewBox="0 0 24 24"><path d="M5 4h11l3 3v12a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1z"/><path d="M8 4v5h7V4"/><path d="M8 20v-6h8v6"/></symbol>
+    <symbol id="i-undo" viewBox="0 0 24 24"><path d="M15 6l4 4-4 4"/><path d="M19 10H9a5 5 0 0 0 0 10h3"/></symbol>
+    <symbol id="i-redo" viewBox="0 0 24 24"><path d="M9 6L5 10l4 4"/><path d="M5 10h10a5 5 0 0 1 0 10h-3"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></symbol>
+    <symbol id="i-command" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="14" rx="3"/><path d="M8 10l2.5 2L8 14"/><path d="M12.5 14.5H16"/></symbol>
+    <symbol id="i-read" viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5c-3.5-.5-6.5 0-8.5 1.5z"/><path d="M12 6.5v13"/></symbol>
+    <symbol id="i-comment" viewBox="0 0 24 24"><path d="M4.5 5.5h15v10h-8l-4.5 4v-4h-2.5z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24"><path d="M5 19l1-4L15.5 5.5a2 2 0 0 1 3 3L9 18z"/><path d="M14 7l3 3"/></symbol>
+    <symbol id="i-sign" viewBox="0 0 24 24"><path d="M3.5 16.5c2.5 0 3.5-9 6-9s-1 9 1.5 9 2.5-4 4.5-4 1 3 3 3h2"/><path d="M3.5 20.5h17"/></symbol>
+    <symbol id="i-pages" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="9" rx="1.2"/><rect x="13" y="4" width="7" height="9" rx="1.2"/><rect x="4" y="15" width="7" height="5" rx="1.2"/><rect x="13" y="15" width="7" height="5" rx="1.2"/></symbol>
+    <symbol id="i-word" viewBox="0 0 24 24"><path d="M6 3.5h8l4 4V20a.5.5 0 0 1-.5.5h-11.5A.5.5 0 0 1 5.5 20V4a.5.5 0 0 1 .5-.5z"/><path d="M14 3.5V8h4"/><path d="M8.5 11.5l1.3 5 1.7-4 1.7 4 1.3-5"/></symbol>
+    <symbol id="i-excel" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 9.5h16M4 14.5h16M10 4v16"/></symbol>
+    <symbol id="i-tools" viewBox="0 0 24 24"><path d="M14.5 6.5a4 4 0 0 0 5 5L13 18a2.1 2.1 0 0 1-3-3z"/><path d="M14.5 6.5L16.5 4.5l3 3-2 2"/><path d="M5 5l4 4M5 9l4-4"/></symbol>
+    <symbol id="i-highlight" viewBox="0 0 24 24"><path d="M14 4.5l5.5 5.5-8 8H6v-5.5z"/><path d="M4 20.5h8"/></symbol>
+    <symbol id="i-underline" viewBox="0 0 24 24"><path d="M7 4.5v6a5 5 0 0 0 10 0v-6"/><path d="M5 20h14"/></symbol>
+    <symbol id="i-strike" viewBox="0 0 24 24"><path d="M16.5 7c-.7-1.6-2.4-2.5-4.5-2.5-2.5 0-4.5 1.4-4.5 3.4 0 1.5 1 2.5 3 3"/><path d="M4 12h16"/><path d="M7.5 16.5c.6 1.9 2.4 3 4.7 3 2.6 0 4.6-1.4 4.6-3.5 0-.8-.3-1.5-.8-2"/></symbol>
+    <symbol id="i-note" viewBox="0 0 24 24"><path d="M5 4.5h14v10l-5 5H5z"/><path d="M14 19.5v-5h5"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 18c3-6 5-11 7-11s-1 9 2 9 3-5 5-5 1.5 3 2 3"/></symbol>
+    <symbol id="i-rect" viewBox="0 0 24 24"><rect x="4" y="6" width="16" height="12" rx="1.5"/></symbol>
+    <symbol id="i-ellipse" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="8.5" ry="6.5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 19L19 5"/><path d="M10 5h9v9"/></symbol>
+    <symbol id="i-line" viewBox="0 0 24 24"><path d="M5 19L19 5"/></symbol>
+    <symbol id="i-eraser" viewBox="0 0 24 24"><path d="M9 19.5l-4.5-4.5a1.5 1.5 0 0 1 0-2.1l8.4-8.4a1.5 1.5 0 0 1 2.1 0l4.5 4.5a1.5 1.5 0 0 1 0 2.1L12 19.5z"/><path d="M8.5 9.5l6 6M12 19.5h8"/></symbol>
+    <symbol id="i-text" viewBox="0 0 24 24"><path d="M5 6.5V5h14v1.5"/><path d="M12 5v14"/><path d="M9 19h6"/></symbol>
+    <symbol id="i-replace" viewBox="0 0 24 24"><path d="M4 6h9M4 10h6M4 14h5"/><path d="M12.5 18.5l1-3.5 6-6a1.6 1.6 0 0 1 2.3 2.3l-6 6z"/></symbol>
+    <symbol id="i-whiteout" viewBox="0 0 24 24"><rect x="3.5" y="8" width="17" height="8" rx="1.5"/><path d="M7 12h10" stroke-dasharray="2 2.5"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M20.5 15.5l-5-5-9 8.5"/></symbol>
+    <symbol id="i-stamp" viewBox="0 0 24 24"><path d="M9.5 4.5h5l-.8 6.5h3.3a2 2 0 0 1 2 2V15H5v-2a2 2 0 0 1 2-2h3.3z"/><path d="M5 18.5h14"/></symbol>
+    <symbol id="i-redact" viewBox="0 0 24 24"><rect x="4" y="9" width="16" height="6" rx="1" fill="currentColor" stroke="none"/><path d="M4 5.5h10M4 18.5h7"/></symbol>
+    <symbol id="i-form" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M7.5 9h4M7.5 15h4"/><rect x="14" y="7.5" width="3" height="3" rx=".5"/><rect x="14" y="13.5" width="3" height="3" rx=".5"/></symbol>
+    <symbol id="i-rotr" viewBox="0 0 24 24"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3"/><path d="M19.5 4.5v4h-4"/></symbol>
+    <symbol id="i-rotl" viewBox="0 0 24 24"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3"/><path d="M4.5 4.5v4h4"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4.5 7h15M10 7V5h4v2"/><path d="M6.5 7l1 12.5h9l1-12.5"/><path d="M10 11v5M14 11v5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-merge" viewBox="0 0 24 24"><path d="M6 4v5a4 4 0 0 0 4 4h4a4 4 0 0 1 4 4v3"/><path d="M18 4v5a4 4 0 0 1-4 4"/><path d="M15 17l3 3 3-3"/></symbol>
+    <symbol id="i-split" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M12 4v16" stroke-dasharray="2 2"/></symbol>
+    <symbol id="i-compress" viewBox="0 0 24 24"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="9.5" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></symbol>
+    <symbol id="i-water" viewBox="0 0 24 24"><path d="M12 3.5s6 6.5 6 10.5a6 6 0 0 1-12 0c0-4 6-10.5 6-10.5z"/></symbol>
+    <symbol id="i-hash" viewBox="0 0 24 24"><path d="M9.5 4l-2 16M16.5 4l-2 16M5 9h15M4 15h15"/></symbol>
+    <symbol id="i-header" viewBox="0 0 24 24"><rect x="4.5" y="3.5" width="15" height="17" rx="1.5"/><path d="M7.5 7h9M7.5 17h9" stroke-width="2.4"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.8v.2"/></symbol>
+    <symbol id="i-blank" viewBox="0 0 24 24"><path d="M6 3.5h8l4 4V20.5H6z"/><path d="M12 10.5v6M9 13.5h6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol>
+    <symbol id="i-sidebar" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M14.5 4.5v15"/></symbol>
+    <symbol id="i-fit" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></symbol>
+    <symbol id="i-fitw" viewBox="0 0 24 24"><path d="M3.5 12h17M7 8.5L3.5 12 7 15.5M17 8.5l3.5 3.5-3.5 3.5"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M19 14.5A7.5 7.5 0 1 1 9.5 5a6 6 0 0 0 9.5 9.5z"/></symbol>
+    <symbol id="i-full" viewBox="0 0 24 24"><path d="M14.5 4.5h5v5M9.5 19.5h-5v-5M19.5 4.5L14 10M4.5 19.5L10 14"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="M14.5 6l-6 6 6 6"/></symbol>
+    <symbol id="i-prev" viewBox="0 0 24 24"><path d="M9.5 6l6 6-6 6"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9.5l6 6 6-6"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6.5h11M9 12h11M9 17.5h11"/><path d="M4.5 6.5h.5M4.5 12h.5M4.5 17.5h.5"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3.5v2.2M12 18.3v2.2M20.5 12h-2.2M5.7 12H3.5M18 6l-1.6 1.6M7.6 16.4L6 18M18 18l-1.6-1.6M7.6 7.6L6 6"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3.5 7a2 2 0 0 1 2-2h4l2 2h7a2 2 0 0 1 2 2v8.5a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 4l8.5 4.5L12 13 3.5 8.5z"/><path d="M3.5 12.5L12 17l8.5-4.5M3.5 16.5L12 21l8.5-4.5"/></symbol>
+    <symbol id="i-select" viewBox="0 0 24 24"><path d="M6 4l12 7.5-5.2 1.3L10 18z"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11" height="11" rx="1.5"/><path d="M15.5 8.5V5.5a1 1 0 0 0-1-1h-9a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h3"/></symbol>
+    <symbol id="i-bold" viewBox="0 0 24 24"><path d="M7.5 5h6a3.5 3.5 0 0 1 0 7h-6zM7.5 12h7a3.5 3.5 0 0 1 0 7h-7z" stroke-width="2.3"/></symbol>
+    <symbol id="i-al-r" viewBox="0 0 24 24"><path d="M4 6h16M9 10h11M4 14h16M11 18h9"/></symbol>
+    <symbol id="i-al-c" viewBox="0 0 24 24"><path d="M4 6h16M7 10h10M4 14h16M8 18h8"/></symbol>
+    <symbol id="i-al-l" viewBox="0 0 24 24"><path d="M4 6h16M4 10h11M4 14h16M4 18h9"/></symbol>
+    <symbol id="i-al-j" viewBox="0 0 24 24"><path d="M4 6h16M4 10h16M4 14h16M4 18h16"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+    <symbol id="i-translate" viewBox="0 0 24 24"><path d="M3.5 5.5h9M8 3.5v2M10.5 5.5c-.6 3.4-3 6.3-6.5 8"/><path d="M5.8 9c1 1.8 2.6 3.3 4.7 4.4"/><path d="M12.5 20.5l4-9 4 9M13.9 17.5h5.2"/></symbol>
+    <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 9V3.5h10V9"/><rect x="3.5" y="9" width="17" height="8" rx="2"/><path d="M7 14h10v6.5H7z"/><path d="M17 11.5h.5"/></symbol>
+    <symbol id="i-id" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2"/><circle cx="8.5" cy="11" r="2"/><path d="M5.5 16c.6-1.6 1.7-2.4 3-2.4s2.4.8 3 2.4"/><path d="M14 10h4.5M14 13.5h3"/></symbol>
+    <symbol id="i-scan" viewBox="0 0 24 24"><path d="M4 8V5.5a1.5 1.5 0 0 1 1.5-1.5H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16"/><path d="M7.5 12h9"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3.5l7 2.8v5.2c0 4.3-2.9 7.6-7 9-4.1-1.4-7-4.7-7-9V6.3z"/><path d="M8.5 12.2h7" stroke-width="2.6"/></symbol>
+    <symbol id="i-photo" viewBox="0 0 24 24"><path d="M6.5 5.5l11-1.5 1.5 15.5-12 1z"/><path d="M9 9.5h6.5M9.3 12.8h6.5M9.6 16h4.4"/><path d="M3.5 8V4.5h3.5M20.5 16v3.5H17" /></symbol>
+    <symbol id="i-inbox" viewBox="0 0 24 24"><rect x="4" y="4.5" width="16" height="15" rx="1.5"/><path d="M4 9h16"/><path d="M8 13h8M8 16.5h5"/><path d="M8 6.8h3" stroke-width="2.4"/></symbol>
+    <symbol id="i-folders" viewBox="0 0 24 24"><path d="M6.5 8.5V6a1.5 1.5 0 0 1 1.5-1.5h3l1.5 1.5H19a1.5 1.5 0 0 1 1.5 1.5v7.5a1.5 1.5 0 0 1-1.5 1.5h-1.5"/><path d="M3.5 10a1.5 1.5 0 0 1 1.5-1.5h3l1.5 1.5H15a1.5 1.5 0 0 1 1.5 1.5V18a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 18z"/></symbol>
+    <symbol id="i-eye-off" viewBox="0 0 24 24"><path d="M3.5 12s3-5.5 8.5-5.5S20.5 12 20.5 12s-3 5.5-8.5 5.5S3.5 12 3.5 12z"/><circle cx="12" cy="12" r="2.5"/><path d="M4.5 19.5l15-15"/></symbol>
+    <symbol id="i-diff" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="7.5" height="15" rx="1.2"/><rect x="13" y="4.5" width="7.5" height="15" rx="1.2"/><path d="M5.5 9h3.5M15 9h3.5M15 13h3.5"/></symbol>
+  </defs>
+</svg>
+
+<!-- ============================================================ الشريط العلوي: تبويبات -->
+<header id="top">
+  <button class="ico" id="homeBtn" title="الرئيسية — الملفات الأخيرة"><span class="mark" dir="ltr">M<span class="mk-rest">HMD</span><i></i></span></button>
+  <div id="tabs" role="tablist" aria-label="الملفات المفتوحة"></div>
+  <button class="ico" id="tabAdd" title="فتح ملف (Ctrl+O)"><svg><use href="#i-plus"/></svg></button>
+  <span class="spring"></span>
+  <button id="cmdBtn" class="cmd" title="كل الأوامر (Ctrl+K)"><svg><use href="#i-search"/></svg><span>ابحث عن أمر أو أداة</span><kbd>Ctrl K</kbd></button>
+  <button class="ico" id="jobsBtn" title="التحويلات" hidden><svg><use href="#i-word"/></svg><b id="jobsCount"></b></button>
+  <button class="ico" id="settingsBtn" title="الإعدادات"><svg><use href="#i-gear"/></svg></button>
+</header>
+
+<!-- ============================================================ المساحة -->
+<div id="stage">
+  <aside id="drawer" hidden aria-label="فهرس الملف">
+    <div class="seg" id="drawerTabs">
+      <button data-d="thumbs" class="on">الصفحات</button><button data-d="outline">الفهرس</button><button data-d="search">البحث</button><button data-d="annots">التعليقات</button>
+    </div>
+    <div id="drawerSearch" class="dsearch" hidden>
+      <input id="q" type="search" placeholder="كلمة أو رقم في الملف" autocomplete="off" aria-label="بحث في الملف">
+      <div class="qopts"><label><input type="checkbox" id="qWhole"> كلمة كاملة</label>
+        <label title="يلقى الكلمة لو فيها حرف غلط — مفيد لصفحات السكانر"><input type="checkbox" id="qFuzzy" checked> تقريبي</label></div>
+    </div>
+    <div class="dbody" id="drawerBody"></div>
+  </aside>
+
+  <main id="desk" tabindex="-1">
+    <section id="home" aria-label="الرئيسية"></section>
+    <div id="pages" hidden></div>
+    <div id="grid" hidden></div>
+  </main>
+
+  <aside id="sheet" hidden aria-labelledby="sheetTitle">
+    <div class="shead"><h2 id="sheetTitle"></h2><button class="ico" id="sheetClose" title="إغلاق (Esc)"><svg><use href="#i-close"/></svg></button></div>
+    <div class="sbody" id="sheetBody"></div>
+  </aside>
+
+  <!-- أوضاع العمل (عائم أعلى الوسط) -->
+  <div id="dock" hidden>
+    <nav id="modes" class="glass" aria-label="الأوضاع"></nav>
+    <div id="toolbar" class="glass" hidden></div>
+  </div>
+
+  <!-- شريط التنسيق فوق النص المحدد -->
+  <div id="fmtbar" class="glass" hidden>
+    <select id="fmtFont" aria-label="الخط"></select>
+    <button data-step="-1" title="تصغير (Ctrl+[)">−</button>
+    <input id="fmtSize" type="number" min="4" max="200" step="0.5" aria-label="الحجم">
+    <button data-step="1" title="تكبير (Ctrl+])">+</button>
+    <i class="bar"></i>
+    <button id="fmtBold" title="عريض (Ctrl+B)"><svg><use href="#i-bold"/></svg></button>
+    <label class="color" title="لون النص"><input id="fmtColor" type="color" value="#000000"><span></span></label>
+    <button class="sw" data-c="#000000" style="--c:#000" title="أسود"></button>
+    <button class="sw" data-c="#1f4fd1" style="--c:#1f4fd1" title="أزرق"></button>
+    <button class="sw" data-c="#c0262d" style="--c:#c0262d" title="أحمر"></button>
+    <i class="bar"></i>
+    <button data-align="right" title="يمين (Ctrl+R)"><svg><use href="#i-al-r"/></svg></button>
+    <button data-align="center" title="وسط (Ctrl+E)"><svg><use href="#i-al-c"/></svg></button>
+    <button data-align="left" title="يسار (Ctrl+L)"><svg><use href="#i-al-l"/></svg></button>
+    <button data-align="justify" title="ضبط (Ctrl+J)"><svg><use href="#i-al-j"/></svg></button>
+    <i class="bar"></i>
+    <button id="fmtDel" title="حذف (Delete)"><svg><use href="#i-trash"/></svg></button>
+  </div>
+
+  <!-- شريط القراءة السفلي -->
+  <div id="pill" class="glass" hidden>
+    <button class="ico" id="drawerBtn" title="الصفحات والفهرس والبحث (Ctrl+F)"><svg><use href="#i-sidebar"/></svg></button>
+    <i class="bar nav"></i>
+    <button class="ico nav" id="prevPg" title="الصفحة السابقة"><svg><use href="#i-prev"/></svg></button>
+    <span class="pg nav"><input id="pageNo" inputmode="numeric" aria-label="رقم الصفحة"><span>من</span><b id="pageCount">0</b></span>
+    <button class="ico nav" id="nextPg" title="الصفحة التالية"><svg><use href="#i-next"/></svg></button>
+    <i class="bar nav"></i>
+    <button class="ico nav" id="zoomOut" title="تصغير (Ctrl −)"><svg><use href="#i-minus"/></svg></button>
+    <button id="zoomVal" class="num nav" title="ملء العرض / الصفحة كاملة">100%</button>
+    <button class="ico nav" id="zoomIn" title="تكبير (Ctrl +)"><svg><use href="#i-plus"/></svg></button>
+    <button class="ico nav" id="spreadBtn" title="عرض صفحتين متقابلتين"><svg><use href="#i-read"/></svg></button>
+    <i class="bar"></i>
+    <button class="ico" id="undo" title="تراجع (Ctrl+Z)" disabled><svg><use href="#i-undo"/></svg></button>
+    <button class="ico" id="redo" title="إعادة (Ctrl+Y)" disabled><svg><use href="#i-redo"/></svg></button>
+    <button class="ico" id="printBtn" title="طباعة (Ctrl+P)"><svg><use href="#i-print"/></svg></button>
+    <span class="savegrp"><button class="save" id="saveBtn" title="حفظ (Ctrl+S)"><svg><use href="#i-save"/></svg><span>حفظ</span><b id="dirty" hidden></b></button><button class="save more" id="saveMore" title="خيارات الحفظ: مضغوط، بكلمة مرور، قابل للبحث…"><svg><use href="#i-down"/></svg></button></span>
+  </div>
+
+  <div id="wsTaskBar" class="glass" hidden><span id="wsTaskTxt"></span><div class="progress"><i id="wsTaskFill"></i></div></div>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+  <div id="dropzone" hidden><div><svg><use href="#i-open"/></svg><b>أفلت الملفات لفتحها</b></div></div>
+</div>
+
+<!-- ============================================================ لوحة الأوامر -->
+<dialog id="palette" aria-label="الأوامر">
+  <input id="palQ" type="text" placeholder="اكتب ما تريد: ضغط، ترقيم، توقيع، Word…" autocomplete="off" dir="auto">
+  <div id="palList" role="listbox"></div>
+</dialog>
+
+<!-- ============================================================ نوافذ -->
+<dialog id="askDlg" class="card">
+  <h3 id="askTitle"></h3><p id="askText"></p>
+  <div class="btns"><button class="primary" id="askYes">متابعة</button><button data-close>إلغاء</button></div>
+</dialog>
+
+<dialog id="pwDlg" class="card">
+  <h3>ملف محمي</h3><p id="pwText"></p>
+  <input id="pwVal" type="password" autocomplete="off" aria-label="كلمة المرور">
+  <div class="btns"><button class="primary" id="pwGo">فتح</button><button data-close>إلغاء</button></div>
+</dialog>
+
+<dialog id="noteDlg" class="card">
+  <h3>ملاحظة</h3>
+  <textarea id="noteVal" dir="auto" rows="4" placeholder="نص الملاحظة"></textarea>
+  <div class="btns"><button class="primary" id="noteGo">إضافة</button><button data-close>إلغاء</button></div>
+</dialog>
+
+<dialog id="signDlg" class="card wide">
+  <h3>التوقيع والختم</h3>
+  <div class="seg" id="signTabs">
+    <button data-tab="saved" class="on">المحفوظة</button><button data-tab="draw">رسم</button><button data-tab="type">كتابة</button><button data-tab="upload">صورة</button>
+  </div>
+  <div data-pane="saved"><div class="sigs" id="sigList"></div><p class="hint" id="sigEmpty">لا توجد توقيعات محفوظة بعد. ارسم توقيعك أو اختر صورته.</p></div>
+  <div data-pane="draw" hidden>
+    <canvas id="sigPad" width="1160" height="400"></canvas>
+    <div class="row">
+      <button class="dot on" data-sigc="#0b2a6b" style="--c:#0b2a6b" aria-label="أزرق"></button>
+      <button class="dot" data-sigc="#111111" style="--c:#111" aria-label="أسود"></button>
+      <button class="dot" data-sigc="#a11d1d" style="--c:#a11d1d" aria-label="أحمر"></button>
+      <span class="spring"></span><button class="quiet" id="sigClear">مسح</button>
+    </div>
+  </div>
+  <div data-pane="type" hidden>
+    <input id="typedSig" type="text" dir="auto" placeholder="اكتب اسمك">
+    <div class="row"><select id="typedFont" aria-label="الخط"></select></div>
+  </div>
+  <div data-pane="upload" hidden>
+    <button id="sigUpload"><svg><use href="#i-image"/></svg>اختيار صورة التوقيع أو الختم…</button>
+    <p class="hint">صورة بخلفية بيضاء أو شفافة. الخلفية البيضاء تُزال تلقائياً.</p>
+    <img id="sigUploaded" alt="" hidden>
+  </div>
+  <label class="opt" id="sigKeepRow"><input type="checkbox" id="sigKeep" checked> احفظه لاستخدامه لاحقاً (على هذا الجهاز فقط)</label>
+  <div class="btns"><button class="primary" id="signGo">ضعه على الصفحة</button><button data-close>إلغاء</button></div>
+</dialog>
+
+
+<div id="selBar" class="selbar" hidden><button data-a="copy">نسخ</button><button data-a="search">بحث في الملف</button></div>
+<div id="ctxMenu" class="selbar ctxmenu" hidden role="menu"></div>
+<div id="ffMenu" class="ffmenu" hidden role="menu"><b class="ffname"></b>
+  <div class="seg"><button data-fv="">بدون</button><button data-fv="check"><svg><use href="#i-check"/></svg>علامة صح</button><button data-fv="shade"><i class="shadebox"></i>تظليل</button></div></div>
+<dialog id="printDlg" class="card xl" aria-labelledby="pdTitle">
+  <div class="pd">
+    <div class="pd-prev">
+      <div class="pd-stage" id="pdStage">
+        <div class="pd-paper" id="pdPaper"><div class="pd-clip" id="pdClip"><img id="pdImg" alt=""></div></div>
+        <div class="pd-crop" id="pdCrop" hidden><div class="pd-cropbox" id="pdCropBox"><img id="pdCropImg" alt="" draggable="false"><div class="pd-sel" id="pdSel" hidden></div></div></div>
+      </div>
+      <div class="pd-nav">
+        <button class="ico" id="pdPrev" title="الصفحة السابقة"><svg><use href="#i-prev"/></svg></button>
+        <span id="pdPos"></span>
+        <button class="ico" id="pdNext" title="الصفحة التالية"><svg><use href="#i-next"/></svg></button>
+        <span class="spring"></span><span class="hint" id="pdSize"></span>
+      </div>
+    </div>
+    <div class="pd-opts">
+      <h3 id="pdTitle">طباعة</h3>
+      <div class="row">
+        <label class="field"><span>حجم الورق</span><select id="pdPaperSel">
+          <option value="A4">A4 (210×297 مم)</option><option value="A3">A3 (297×420 مم)</option><option value="A5">A5 (148×210 مم)</option>
+          <option value="B4">B4 (250×353 مم)</option><option value="B5">B5 (176×250 مم)</option>
+          <option value="Letter">Letter</option><option value="Legal">Legal</option></select></label>
+        <label class="field"><span>الهامش</span><select id="pdMargin"><option value="0">بدون</option><option value="5" selected>صغير</option><option value="10">عادي</option><option value="20">كبير</option></select></label>
+      </div>
+      <div class="field"><span>اتجاه الورقة</span><div class="seg" id="pdOrient"><button data-v="auto" class="on">تلقائي</button><button data-v="portrait">طولي</button><button data-v="landscape">عرضي</button></div></div>
+      <div class="field"><span>حجم المحتوى على الورقة</span><div class="seg" id="pdFit"><button data-v="fit" class="on" title="يكبر أو يصغر ليملأ الورقة بدون قص">ملاءمة الورقة</button><button data-v="fill" title="يملأ الورقة بالكامل ويقص الزائد">تعبئة</button><button data-v="actual" title="بدون تكبير أو تصغير">الحجم الأصلي</button></div></div>
+      <div class="row">
+        <label class="field"><span>الصفحات</span><select id="pdScope"><option value="all">كل الصفحات</option><option value="cur">الصفحة الحالية</option><option value="sel">المحددة</option><option value="range">نطاق…</option></select></label>
+        <label class="field" id="pdRangeF" hidden><span>مثال: 1-3, 5</span><input id="pdRange" type="text" class="ltr" placeholder="1-3, 5"></label>
+      </div>
+      <div class="field"><span>جزء الصفحة (الفراغ الأبيض يختفي والجزء يكبر ليملأ الورقة)</span>
+        <div class="seg" id="pdArea"><button data-v="full" class="on">الصفحة كاملة</button><button data-v="auto">قص الأبيض تلقائياً</button><button data-v="pick">تحديد بالماوس</button></div>
+        <p class="hint" id="pdAreaNote" hidden>اسحب على الصفحة لتحديد الجزء المطلوب.</p>
+        <label class="opt" id="pdAllRow" hidden><input type="checkbox" id="pdAll" checked> نفس الجزء لكل الصفحات</label>
+      </div>
+      <div class="printer-box" data-for="pd"></div>
+      <div class="btns"><button class="primary" id="pdGo"><svg><use href="#i-print"/></svg>طباعة</button><button id="pdSave">حفظ PDF بهذا الحجم…</button><button data-close>إلغاء</button></div>
+      <p class="hint pd-sys" style="margin:10px 0 0"><button class="linkish" id="pdSys">نافذة طباعة ويندوز…</button> لإعدادات الطابعة المتقدمة.</p>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="idDlg" class="card xl" aria-labelledby="idTitle">
+  <h3 id="idTitle">طباعة هويات ومستندات</h3>
+  <p class="hint" style="margin-top:0">أضف بطاقة أو أكثر (وجه وظهر) ومستندات مثل دفتر السيارة. تنطبع كلها على ورقة وحدة بالترتيب: البطاقة بمقاسها الحقيقي، والمستند بنسبته.</p>
+  <div class="id-grid">
+    <div class="id-main">
+      <div id="idList"></div>
+      <div class="id-add"><button id="idAddCard"><svg><use href="#i-plus"/></svg>بطاقة أخرى (وجه وظهر)</button><button id="idAddDoc"><svg><use href="#i-plus"/></svg>مستند (دفتر سيارة، ورقة، جواز…)</button></div>
+    </div>
+    <div class="id-out">
+      <div class="id-sheet"><img id="idPrev" alt="معاينة الورقة"><span class="hint" id="idPrevEmpty">المعاينة تظهر هنا</span></div>
+      <div class="field"><span>الوجه والظهر</span><div class="seg" id="idLayout"><button data-v="side" class="on">جنب بعض</button><button data-v="stack">فوق بعض</button></div></div>
+      <div class="field"><span>مقاس البطاقات</span><div class="seg" id="idScale"><button data-v="1" class="on" title="85.6 × 54 مم — مثل البطاقة">حقيقي</button><button data-v="1.5">أكبر ×1.5</button><button data-v="2">أكبر ×2</button></div></div>
+      <div class="field"><span>المكان</span><div class="seg" id="idPos"><button data-v="top" class="on">أعلى الورقة</button><button data-v="center">الوسط</button></div></div>
+      <div class="row"><label class="field"><span>الورق</span><select id="idPaper"><option>A4</option><option>A5</option><option>Letter</option></select></label></div>
+      <label class="opt"><input type="checkbox" id="idBorder" checked> إطار خفيف للقص</label>
+      <label class="opt"><input type="checkbox" id="idEnhance"> توضيح الصورة (لصور الجوال المعتمة)</label>
+      <div class="printer-box" data-for="id"></div>
+    </div>
+  </div>
+  <div class="btns"><button class="primary" id="idPrint"><svg><use href="#i-print"/></svg>طباعة</button><button id="idSave">حفظ PDF…</button><button id="idOpen">فتح في MHMD</button><button data-close>إغلاق</button></div>
+</dialog>
+
+<dialog id="reviewDlg" class="card xl" aria-labelledby="rvTitle">
+  <div class="rv-head">
+    <h3 id="rvTitle">مراجعة التحويل</h3>
+    <span class="hint" id="rvStats"></span>
+    <span class="spring"></span>
+    <div class="seg" id="rvFilter"><button data-f="flagged" class="on">المشكوك فيه</button><button data-f="all">الكل</button></div>
+    <button class="ico" data-close title="إغلاق"><svg><use href="#i-close"/></svg></button>
+  </div>
+  <div class="rv-grid">
+    <div class="rv-side">
+      <input id="rvQ" type="search" placeholder="ابحث في المقاطع…" dir="auto">
+      <div class="rv-list" id="rvList"></div>
+    </div>
+    <div class="rv-main">
+      <div class="rv-crop" id="rvCrop"><span class="hint">اختر مقطعاً لعرض صورته من الأصل</span></div>
+      <div class="rv-meta" id="rvMeta"></div>
+      <textarea id="rvText" rows="4" dir="auto" placeholder="النص المستخرج"></textarea>
+      <div class="btns">
+        <button class="primary" id="rvSave"><svg><use href="#i-check"/></svg>حفظ وإعادة تصدير Word و Excel</button>
+        <button id="rvGloss">إضافة الكلمة المحددة للقاموس</button>
+        <span class="spring"></span>
+        <button id="rvPrev">السابق</button>
+        <button id="rvNext">التالي</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="cmpDlg" class="card xl" aria-labelledby="cmpTitle">
+  <div class="rv-head">
+    <h3 id="cmpTitle">مقارنة ملفين PDF</h3>
+    <span class="hint" id="cmpStats"></span>
+    <span class="spring"></span>
+    <label class="opt" style="margin:0"><input type="checkbox" id="cmpOnlyDiff" checked> الصفحات المختلفة فقط</label>
+    <button class="ico" data-close title="إغلاق"><svg><use href="#i-close"/></svg></button>
+  </div>
+  <div class="rv-grid">
+    <div class="rv-side">
+      <div class="rv-list" id="cmpList"></div>
+    </div>
+    <div class="rv-main">
+      <div class="seg" id="cmpViewTabs" style="max-width:340px">
+        <button data-v="diff" class="on">الفروقات بالأحمر</button><button data-v="side">جنب بعض</button><button data-v="text">التعديلات النصية</button>
+      </div>
+      <div id="cmpBody" class="cmp-body"></div>
+    </div>
+  </div>
+</dialog>
+
+<script src="/ui2/core.js?v=__VERSION__"></script>
+<script src="/ui2/viewer.js?v=__VERSION__"></script>
+<script src="/ui2/editor.js?v=__VERSION__"></script>
+<script src="/ui2/sheets.js?v=__VERSION__"></script>
+<script src="/ui2/forms.js?v=__VERSION__"></script>
+<script src="/ui2/print.js?v=__VERSION__"></script>
+<script src="/ui2/tools.js?v=__VERSION__"></script>
+<script src="/ui2/textlayer.js?v=__VERSION__"></script>
+<script src="/ui2/main.js?v=__VERSION__"></script>
+</body>
+</html>

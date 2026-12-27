@@ -1,0 +1,10 @@
+PyMuPDF>=1.24.0
+pypdfium2>=4.30.0
+opencv-python-headless>=4.8
+numpy>=1.24
+python-docx>=1.2
+openpyxl>=3.1
+fonttools>=4.40
+Pillow>=10.0
+uharfbuzz
+freetype-py

@@ -1,0 +1,6 @@
+# بيانات التطبيق في متجر مايكروسوفت. انسخ هذا الملف باسم msix_config.txt وعبّي القيم
+# من Partner Center: التطبيق ← Product management ← Product identity (كما هي، بدون < >).
+IdentityName = <Package/Identity/Name>
+Publisher = <Package/Identity/Publisher>
+PublisherDisplayName = <Package/Properties/PublisherDisplayName>
+DisplayName = <الاسم المحجوز في المتجر>

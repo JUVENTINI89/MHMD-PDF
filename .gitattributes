@@ -1,2 +1,7 @@
-# Auto detect text files and perform LF normalization
 * text=auto
+*.iss text eol=crlf
+*.onnx binary
+*.traineddata binary
+*.pdf binary
+*.gz binary
+*.ico binary
